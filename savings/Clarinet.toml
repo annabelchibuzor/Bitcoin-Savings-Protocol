@@ -1,0 +1,11 @@
+[project]
+name = "savings"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.btc-savings]
+path = "contracts/btc-savings.clar"
+depends_on = []
